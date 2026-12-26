@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 180" width="860" height="180" role="img" aria-label="xqj0423 — Mechanical Engineering, CAD Verification &amp; Industrial PHM">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3f6fa"/>
+    </linearGradient>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e2e8f0" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0.5" y="0.5" width="859" height="179" rx="10" fill="url(#bg-light)" stroke="#d0d7de"/>
+  <rect x="1" y="1" width="858" height="178" rx="9.5" fill="url(#grid-light)" opacity="0.65"/>
+
+  <!-- Subtle drafting corner ticks -->
+  <g stroke="#0969da" stroke-width="1.2" opacity="0.55">
+    <path d="M 14 24 L 14 14 L 24 14" fill="none"/>
+    <path d="M 846 24 L 846 14 L 836 14" fill="none"/>
+    <path d="M 14 156 L 14 166 L 24 166" fill="none"/>
+    <path d="M 846 156 L 846 166 L 836 166" fill="none"/>
+  </g>
+
+  <!-- Left typography block -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="38" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#0969da">MECHANICAL ENGINEERING  ·  CAD VERIFICATION  ·  INDUSTRIAL PHM</text>
+
+    <text x="38" y="86" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#0f172a">xqj0423</text>
+
+    <text x="38" y="116" font-size="14" font-weight="400" fill="#475569">Parametric CAD automation, B-Rep / STEP export verification &amp; predictive maintenance.</text>
+
+    <!-- Bottom divider + stack spec line -->
+    <line x1="38" y1="134" x2="560" y2="134" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="38" y="153" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#64748b">SOLIDWORKS 2026   /   build123d   /   Open CASCADE   /   Rust   /   PyTorch</text>
+  </g>
+
+  <!-- Right orthographic CAD flange blueprint -->
+  <g transform="translate(724, 90)">
+    <!-- Centerlines (ISO dash-dot) -->
+    <line x1="-74" y1="0" x2="74" y2="0" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="12 4 2 4"/>
+    <line x1="0" y1="-68" x2="0" y2="68" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="12 4 2 4"/>
+
+    <!-- Subtle filled section ring -->
+    <circle cx="0" cy="0" r="54" fill="#0969da" fill-opacity="0.04" stroke="#1e293b" stroke-width="1.4"/>
+    <!-- Bolt circle diameter (BCD) -->
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#0969da" stroke-width="1" stroke-dasharray="4 3" opacity="0.8"/>
+    <!-- Stepped bore -->
+    <circle cx="0" cy="0" r="21" fill="#ffffff" fill-opacity="0.85" stroke="#1e293b" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="14" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="2 2"/>
+
+    <!-- 6 bolt holes on BCD r=38 -->
+    <g fill="#ffffff" stroke="#0969da" stroke-width="1.2">
+      <circle cx="38" cy="0" r="4.8"/>
+      <circle cx="19" cy="-32.91" r="4.8"/>
+      <circle cx="-19" cy="-32.91" r="4.8"/>
+      <circle cx="-38" cy="0" r="4.8"/>
+      <circle cx="-19" cy="32.91" r="4.8"/>
+      <circle cx="19" cy="32.91" r="4.8"/>
+    </g>
+
+    <!-- Leader callout -->
+    <polyline points="23,-36 44,-54 96,-54" fill="none" stroke="#0969da" stroke-width="1"/>
+    <circle cx="22.5" cy="-35.5" r="1.8" fill="#0969da"/>
+    <text x="46" y="-58" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#0969da">6×Ø10  BCD 76</text>
+
+    <!-- Datum label -->
+    <rect x="46" y="42" width="54" height="16" rx="2.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+    <text x="73" y="53" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#475569">TOL ±0.01</text>
+  </g>
+</svg>

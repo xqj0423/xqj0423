@@ -1,29 +1,78 @@
-### Hi, I'm xqj0423
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="xqj0423 — Mechanical Engineering, CAD Verification & Industrial PHM" src="./assets/header-light.svg" width="100%">
+</picture>
 
-Mechanical Engineering · SolidWorks & build123d CAD Automation · Industrial PHM & Predictive Maintenance · AI Agent Skills
+<br/>
 
-机械工程背景，专注 **SolidWorks / build123d 参数化 CAD 自动化**、**工业设备故障诊断与剩余寿命预测（PHM）**，以及面向工程与科研场景的 **AI Agent Skills**。
+I build mechanical parts in Python, verify what survives CAD / STEP export with Open CASCADE and SOLIDWORKS 2026 COM automation, and develop industrial PHM models and traceable engineering Agent Skills.
+
+机械工程背景，用**参数化模型、独立几何内核校验、实测数据与回归测试**，做可复现的 CAD 自动化、工业设备预测性维护（PHM）与工程 AI Agent Skills。
 
 ---
 
-#### Featured Repositories / 代表项目
+### Tech Stack / 技术栈
 
-**CAD & Mechanical Design**
-- [**cad_parts**](https://github.com/xqj0423/cad_parts) — Parametric mechanical parts library built with `build123d` (flanges, stepped shafts, involute gears, V-pulleys, bearings, assemblies, 2D DXF/SVG projections, STEP export & `pytest` verification).
-- [**mech-design-skills-cn**](https://github.com/xqj0423/mech-design-skills-cn) — Traceable mechanical design Agent Skills linking calculation reports (`gb-calc-report`), tolerance & fit checks (`gb-fit-check`), parametric STEP modeling (`calc-to-part`), and GB-style 2D engineering drawings (`build123d-gb-drawing`).
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+  <img alt="SOLIDWORKS 2026" src="https://img.shields.io/badge/SOLIDWORKS_2026-DA291C?style=flat-square&logo=dassaultsystemes&logoColor=white" />
+  <img alt="build123d" src="https://img.shields.io/badge/build123d-1F6FEB?style=flat-square" />
+  <img alt="Open CASCADE" src="https://img.shields.io/badge/Open_CASCADE-0A5C8A?style=flat-square" />
+  <img alt="STEP/DXF" src="https://img.shields.io/badge/STEP%2FDXF-475569?style=flat-square" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+</p>
 
-**Industrial PHM & Machine Learning**
+---
+
+### CAD, Geometry Verification & Toolpaths
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">What It Verifies / Delivers</th>
+      <th align="left">Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/xqj0423/brep-witness-bench"><b>brep-witness-bench</b></a></td>
+      <td>62-model STEP benchmark with three-source ground truth; full OCCT validator catches 27/27 controlled errors, including 14 missed by volume-only checks</td>
+      <td><code>Python</code> <code>OCCT</code> <code>STEP</code></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/xqj0423/cad_parts"><b>cad_parts</b></a></td>
+      <td>Parametric mechanical parts library (flanges, shafts, gears, pulleys, assemblies) + <b>STEP Witness v0.2.0</b> CLI for Z-axis through, blind, counterbored &amp; stepped hole inspection</td>
+      <td><code>build123d</code> <code>DXF/SVG</code> <code>pytest</code></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/xqj0423/laser-scanline-fill"><b>laser-scanline-fill</b></a><br/><a href="https://xqj0423.github.io/laser-scanline-fill/"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-0969da?style=flat-square" /></a></td>
+      <td>Parallel scanline hatch fill for laser &amp; CNC toolpaths — Clipper kerf offset, analytic scan fill, millimeter DXF export, single-file offline demo with tests</td>
+      <td><code>HTML5 Canvas</code> <code>Clipper</code> <code>DXF</code></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/xqj0423/mech-design-skills-cn"><b>mech-design-skills-cn</b></a></td>
+      <td>6 traceable GB mechanical design Agent Skills linking calculation reports (<code>gb-calc-report</code>), tolerance checks, SHA-256 traced STEP parts, and first-angle drawings</td>
+      <td><code>Agent Skills</code> <code>build123d</code> <code>GB</code></td>
+    </tr>
+  </tbody>
+</table>
+
+### Industrial PHM & Predictive Maintenance
+
 - [**cmapss-engine-rul-prediction**](https://github.com/xqj0423/cmapss-engine-rul-prediction) — Turbofan engine Remaining Useful Life (RUL) prediction on NASA C-MAPSS (FD001–FD004) with health-indicator features, LightGBM, and sequence models.
-- [**tool-wear-prediction-phm2010**](https://github.com/xqj0423/tool-wear-prediction-phm2010) — Milling cutter flank wear (`VB`) prediction on PHM 2010 under strict Leave-One-Cutter-Out (LOCO) evaluation.
+- [**tool-wear-prediction-phm2010**](https://github.com/xqj0423/tool-wear-prediction-phm2010) — Milling cutter flank wear (`VB`) prediction from force, vibration, and AE signals on PHM 2010 under strict Leave-One-Cutter-Out (LOCO) evaluation.
 - [**cwru-bearing-fault-diagnosis**](https://github.com/xqj0423/cwru-bearing-fault-diagnosis) — 10-class bearing fault classification on CWRU 12 kHz vibration data with a WDCNN-style 1D-CNN under cross-load evaluation.
 
-**AI Agent Skills & Engineering Tools**
-- [**academic-paper-cn**](https://github.com/xqj0423/academic-paper-cn) — AI-assisted Chinese engineering paper writing, verification checklist, and TeX-free KaTeX vector PDF export skill.
-- [**stripe-webhook-sentry**](https://github.com/xqj0423/stripe-webhook-sentry) — Stripe webhook heuristic linters, local signature simulators, and a tested PostgreSQL Checkout example.
-
 ---
 
-#### Open-Source Contributions / 开源贡献
+### Open-Source CAD Contributions / 开源贡献
 
-- [**dutchman-cad/dutchman#1975**](https://github.com/dutchman-cad/dutchman/issues/1975) — Contributed 6 complete SolidWorks 2026 native test suites (35 native `.sldprt`/`.sldasm` models, STEP AP214 exports, eDrawings files, and reproducible recipes under CC0 1.0).
-- [**luigidoria/CADapter**](https://github.com/luigidoria/CADapter) — Submitted PRs for SolidWorks COM reconnect hardening ([#1](https://github.com/luigidoria/CADapter/pull/1)) and assembly collision verification ([#2](https://github.com/luigidoria/CADapter/pull/2)).
+| Upstream | Status & Reference | Contribution |
+| :--- | :--- | :--- |
+| **cadmpeg/cadmpeg** | Open PR · [#5260](https://github.com/cadmpeg/cadmpeg/pull/5260) · [dutchman#2092](https://github.com/dutchman-cad/dutchman/issues/2092#issuecomment-8081707105) | Rust `.sldprt` parser reading table-driven pattern rows and their coordinate frame |
+| **dutchman-cad/dutchman** | Maintainer-checked · [Issue #1975](https://github.com/dutchman-cad/dutchman/issues/1975#issuecomment-8066935418) · [14 Pattern Parts](https://github.com/dutchman-cad/dutchman/issues/1975#issuecomment-8082197454) | 35 native SOLIDWORKS files across six CC0 test suites + 14 table-driven pattern parts. In one case, requesting a skip on the last row still left all four holes in the reopened part; recorded the actual hole positions alongside requested skips, and [the maintainer checked all 14 STEP files](https://github.com/dutchman-cad/dutchman/issues/1975#issuecomment-8082419416) |
+| **luigidoria/CADapter** | Submitted PRs · [#1](https://github.com/luigidoria/CADapter/pull/1) · [#2](https://github.com/luigidoria/CADapter/pull/2) | SolidWorks MCP patches for COM reconnect / RPC disconnect hardening and assembly solver motion &amp; collision checks |
