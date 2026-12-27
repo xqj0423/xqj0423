@@ -12,6 +12,18 @@ I build mechanical parts in Python, verify what survives CAD / STEP export with 
 
 ---
 
+### Featured Projects / 精选项目
+
+- **STEP Witness · v0.3.0** — Verify STEP geometry against independent drawing requirements. 用 Open CASCADE 离线核对孔、端面轮廓及能力范围内的定向倒角。 [GitHub](https://github.com/xqj0423/cad_parts) · [v0.3.0 release](https://github.com/xqj0423/cad_parts/releases/tag/v0.3.0) · [PyPI](https://pypi.org/project/cadparts-witness/0.3.0/)
+- **BRep Witness Benchmark · v0.3.0** — Reproduce CAD geometry checks on labeled STEP pairs. 用公开 STEP 样件、受控错误与等效对照比较不同校验方法。 [GitHub](https://github.com/xqj0423/brep-witness-bench) · [v0.3.0 release](https://github.com/xqj0423/brep-witness-bench/releases/tag/v0.3.0) · [PyPI](https://pypi.org/project/brep-witness-bench/0.3.0/)
+
+**倒角方向反例 / Chamfer direction.** 把同一条棱上的 Y 向 8 mm、Z 向 4 mm 退距对调，体积和表面积仍相同。STEP Witness 按图样分别核对两个方向的退距，能识别这处错误。 [公开反例 C05 / ADV09](https://github.com/xqj0423/brep-witness-bench/blob/v0.3.0/docs/step-witness-directed-chamfer.md)
+
+- **独立倒角盲测**：STEP Witness 在单实体平面挤出块的单条定向外倒角范围内，正确判定 **24/24** 件。另有 **6 个**超范围探针均返回 `unsupported`。 [发布记录](https://github.com/xqj0423/cad_parts/releases/tag/v0.3.0)
+- **公开基准**：STEP Witness v2 在 BRep Witness Benchmark 中检出 **19/27** 个受控错误，加不加体积校验的结果一致。 [公开评分记录](https://github.com/xqj0423/brep-witness-bench/pull/2)
+
+---
+
 ### Tech Stack / 技术栈
 
 <p>
@@ -27,7 +39,7 @@ I build mechanical parts in Python, verify what survives CAD / STEP export with 
 
 ---
 
-### CAD, Geometry Verification & Toolpaths
+### CAD Toolpaths & Mechanical Design / CAD 刀路与机械设计
 
 <table>
   <thead>
@@ -38,16 +50,6 @@ I build mechanical parts in Python, verify what survives CAD / STEP export with 
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td><a href="https://github.com/xqj0423/brep-witness-bench"><b>brep-witness-bench</b></a></td>
-      <td>62-model STEP benchmark with three-source ground truth; full OCCT validator catches 27/27 controlled errors, including 14 missed by volume-only checks</td>
-      <td><code>Python</code> <code>OCCT</code> <code>STEP</code></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/xqj0423/cad_parts"><b>cad_parts</b></a></td>
-      <td>Parametric mechanical parts library (flanges, shafts, gears, pulleys, assemblies) + <b>STEP Witness</b> CLI for inspecting Z-axis through, blind, counterbored, stepped and <a href="https://github.com/xqj0423/cad_parts/blob/main/docs/holes-v2.md#锥形沉孔-countersink">countersunk holes</a></td>
-      <td><code>build123d</code> <code>DXF/SVG</code> <code>pytest</code></td>
-    </tr>
     <tr>
       <td><a href="https://github.com/xqj0423/laser-scanline-fill"><b>laser-scanline-fill</b></a><br/><a href="https://xqj0423.github.io/laser-scanline-fill/"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-0969da?style=flat-square" /></a></td>
       <td>Parallel scanline hatch fill for laser &amp; CNC toolpaths — Clipper kerf offset, analytic scan fill, millimeter DXF export, single-file offline demo with tests</td>
