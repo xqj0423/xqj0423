@@ -45,7 +45,7 @@ I build mechanical parts in Python, verify what survives CAD / STEP export with 
     </tr>
     <tr>
       <td><a href="https://github.com/xqj0423/cad_parts"><b>cad_parts</b></a></td>
-      <td>Parametric mechanical parts library (flanges, shafts, gears, pulleys, assemblies) + <b>STEP Witness v0.2.0</b> CLI for Z-axis through, blind, counterbored &amp; stepped hole inspection</td>
+      <td>Parametric mechanical parts library (flanges, shafts, gears, pulleys, assemblies) + <b>STEP Witness</b> CLI for inspecting Z-axis through, blind, counterbored, stepped and <a href="https://github.com/xqj0423/cad_parts/blob/main/docs/holes-v2.md#锥形沉孔-countersink">countersunk holes</a></td>
       <td><code>build123d</code> <code>DXF/SVG</code> <code>pytest</code></td>
     </tr>
     <tr>
@@ -73,6 +73,6 @@ I build mechanical parts in Python, verify what survives CAD / STEP export with 
 
 | Upstream | Status & Reference | Contribution |
 | :--- | :--- | :--- |
-| **cadmpeg/cadmpeg** | Merged PR · [#5260](https://github.com/cadmpeg/cadmpeg/pull/5260) · [dutchman#2092](https://github.com/dutchman-cad/dutchman/issues/2092#issuecomment-8081707105) | Rust `.sldprt` parser reading table-driven pattern rows and their coordinate frame |
+| **cadmpeg/cadmpeg** | Merged PRs · [#5260](https://github.com/cadmpeg/cadmpeg/pull/5260) · [#5310](https://github.com/cadmpeg/cadmpeg/pull/5310) · [dutchman#2092](https://github.com/dutchman-cad/dutchman/issues/2092#issuecomment-8081707105) | Extended the Rust `.sldprt` parser to read table-driven pattern rows, their coordinate frame and skipped instances |
 | **dutchman-cad/dutchman** | Maintainer-checked · [Issue #1975](https://github.com/dutchman-cad/dutchman/issues/1975#issuecomment-8066935418) · [14 Pattern Parts](https://github.com/dutchman-cad/dutchman/issues/1975#issuecomment-8082197454) | 35 native SOLIDWORKS files across six CC0 test suites + 14 table-driven pattern parts. In one case, requesting a skip on the last row still left all four holes in the reopened part; recorded the actual hole positions alongside requested skips, and [the maintainer checked all 14 STEP files](https://github.com/dutchman-cad/dutchman/issues/1975#issuecomment-8082419416) |
 | **luigidoria/CADapter** | Submitted PRs · [#1](https://github.com/luigidoria/CADapter/pull/1) · [#2](https://github.com/luigidoria/CADapter/pull/2) | SolidWorks MCP patches for COM reconnect / RPC disconnect hardening and assembly solver motion &amp; collision checks |
