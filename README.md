@@ -12,10 +12,16 @@ I build mechanical parts in Python, verify what survives CAD / STEP export with 
 
 ---
 
+## [CAD Witness](https://github.com/xqj0423/cad-witness) [v0.1.0](https://github.com/xqj0423/cad-witness/releases/tag/v0.1.0) is out
+
+CAD Witness verifies STEP geometry against a supplied specification. On the frozen 280-case benchmark, it accepted 84/84 valid parts with zero false positives, detected defects in 172/172 faulty parts, and correctly rejected the remaining 24 inputs.
+
 ### Featured Projects / 精选项目
 
-- **STEP Witness · v0.3.0** — Verify STEP geometry against independent drawing requirements. 用 Open CASCADE 离线核对孔、端面轮廓及能力范围内的定向倒角。 [GitHub](https://github.com/xqj0423/cad_parts) · [v0.3.0 release](https://github.com/xqj0423/cad_parts/releases/tag/v0.3.0) · [PyPI](https://pypi.org/project/cadparts-witness/0.3.0/)
-- **BRep Witness Benchmark · v0.3.0** — Reproduce CAD geometry checks on labeled STEP pairs. 用公开 STEP 样件、受控错误与等效对照比较不同校验方法。 [GitHub](https://github.com/xqj0423/brep-witness-bench) · [v0.3.0 release](https://github.com/xqj0423/brep-witness-bench/releases/tag/v0.3.0) · [PyPI](https://pypi.org/project/brep-witness-bench/0.3.0/)
+- [cad_parts](https://github.com/xqj0423/cad_parts) — Parametric mechanical parts and STEP geometry checks.
+- [brep-witness-bench](https://github.com/xqj0423/brep-witness-bench) — A reproducible benchmark for CAD geometry checks on labeled STEP pairs.
+- [laser-scanline-fill](https://github.com/xqj0423/laser-scanline-fill) — Scanline hatch fill for laser toolpaths.
+- [Agent HUD #364](https://github.com/jazzenchen/agent-hud-open/pull/364) — Merged an optimization that caches repeated executable lookups on Windows.
 
 **倒角方向反例 / Chamfer direction.** 把同一条棱上的 Y 向 8 mm、Z 向 4 mm 退距对调，体积和表面积仍相同。STEP Witness 按图样分别核对两个方向的退距，能识别这处错误。 [公开反例 C05 / ADV09](https://github.com/xqj0423/brep-witness-bench/blob/v0.3.0/docs/step-witness-directed-chamfer.md)
 
