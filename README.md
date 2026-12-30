@@ -8,7 +8,7 @@
 
 I build mechanical parts in Python, verify what survives CAD / STEP export with Open CASCADE and SOLIDWORKS 2026 COM automation, and develop industrial PHM models and traceable engineering Agent Skills.
 
-机械工程背景，用**参数化模型、独立几何内核校验、实测数据与回归测试**，做可复现的 CAD 自动化、工业设备预测性维护（PHM）与工程 AI Agent Skills。
+机械工程背景，用**参数化模型、独立几何校验、实测数据与回归测试**，做可复现的 CAD 自动化、工业设备预测性维护（PHM）与工程 AI Agent Skills。
 
 ---
 
