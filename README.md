@@ -12,14 +12,23 @@ I build mechanical parts in Python, verify what survives CAD / STEP export with 
 
 ---
 
-## [CAD Witness](https://github.com/xqj0423/cad-witness) [v0.4.0](https://github.com/xqj0423/cad-witness/releases/tag/v0.4.0) is out
+## [CAD Witness](https://github.com/xqj0423/cad-witness) [v0.5.1](https://github.com/xqj0423/cad-witness/releases/tag/v0.5.1) is out
 
-CAD Witness verifies delivered STEP geometry against a supplied specification. v0.4.0 adds an optional stdio MCP server for agent workflows, alongside the CLI and GitHub Action. A PASS applies only to the five declared checks and supplied tolerances; UNSUPPORTED is not PASS.
+Independent STEP geometry verification for AI CAD deliveries — `PASS`, `FAIL`, or `UNSUPPORTED` with measurement evidence against a declared spec.
 
-On the frozen 280-case benchmark, it accepted 84/84 valid parts with zero false positives, detected defects in 172/172 faulty parts, and correctly rejected the remaining 24 inputs. The 56 held-out cases were not rerun for v0.4.0.
+独立验收 AI 建模交付的 STEP 几何，返回带测量证据的 `PASS` / `FAIL` / `UNSUPPORTED`。`PASS` 只证明声明的局部几何符合给定公差，不代表整体设计正确；`UNSUPPORTED` 不等于 `PASS`。
+
+[Repo](https://github.com/xqj0423/cad-witness) · [Release v0.5.1](https://github.com/xqj0423/cad-witness/releases/tag/v0.5.1) · [PyPI](https://pypi.org/project/cad-witness/) · [MCP Registry (`io.github.xqj0423/cad-witness`)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.xqj0423%2Fcad-witness/versions/latest)
+
+**Latest / 最新动态**
+
+- **v0.5.0** — 新增闭世界完整性检查（`closed` 模式做面记账，未声明的型腔/倒角不再静默放过，`open` 为默认）。[Release](https://github.com/xqj0423/cad-witness/releases/tag/v0.5.0)
+- **v0.4.0** — 新增 stdio MCP server（`cad-witness-mcp`），现已上架官方 MCP registry。[Release](https://github.com/xqj0423/cad-witness/releases/tag/v0.4.0)
+- **v0.3.0** — GitHub Action 分发入口（v0.3.1 起覆盖 Windows/Linux runner）。[Release](https://github.com/xqj0423/cad-witness/releases/tag/v0.3.0)
 
 ### Featured Projects / 精选项目
 
+- [cad-witness](https://github.com/xqj0423/cad-witness) — STEP geometry checks for AI CAD workflows (CLI, GitHub Action, stdio MCP); `PASS` / `FAIL` / `UNSUPPORTED` with evidence.
 - [cad_parts](https://github.com/xqj0423/cad_parts) — Parametric mechanical parts and STEP geometry checks.
 - [brep-witness-bench](https://github.com/xqj0423/brep-witness-bench) — A reproducible benchmark for CAD geometry checks on labeled STEP pairs.
 - [laser-scanline-fill](https://github.com/xqj0423/laser-scanline-fill) — Scanline hatch fill for laser toolpaths.
