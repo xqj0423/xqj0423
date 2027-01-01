@@ -12,9 +12,11 @@ I build mechanical parts in Python, verify what survives CAD / STEP export with 
 
 ---
 
-## [CAD Witness](https://github.com/xqj0423/cad-witness) [v0.1.0](https://github.com/xqj0423/cad-witness/releases/tag/v0.1.0) is out
+## [CAD Witness](https://github.com/xqj0423/cad-witness) [v0.4.0](https://github.com/xqj0423/cad-witness/releases/tag/v0.4.0) is out
 
-CAD Witness verifies STEP geometry against a supplied specification. On the frozen 280-case benchmark, it accepted 84/84 valid parts with zero false positives, detected defects in 172/172 faulty parts, and correctly rejected the remaining 24 inputs.
+CAD Witness verifies delivered STEP geometry against a supplied specification. v0.4.0 adds an optional stdio MCP server for agent workflows, alongside the CLI and GitHub Action. A PASS applies only to the five declared checks and supplied tolerances; UNSUPPORTED is not PASS.
+
+On the frozen 280-case benchmark, it accepted 84/84 valid parts with zero false positives, detected defects in 172/172 faulty parts, and correctly rejected the remaining 24 inputs. The 56 held-out cases were not rerun for v0.4.0.
 
 ### Featured Projects / 精选项目
 
